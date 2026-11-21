@@ -2,7 +2,7 @@ package Algorithm.LeetCode.LeetCode_692_Top_K_Frequent_Words;
 
 import java.util.*;
 
-class Solution {
+class Solution_NlogN {
     public List<String> topKFrequent(String[] words, int k) {
         Map<String, Integer> map = new HashMap<>();
         List<String> res = new ArrayList<>();
