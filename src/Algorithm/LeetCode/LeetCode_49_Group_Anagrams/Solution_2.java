@@ -23,6 +23,10 @@ class Solution_2 {
             ans.add(entry.getValue());
         }
 
+//        for (List<String> list : map.values()) {
+//            ans.add(list);
+//        }
+
         return ans;
     }
 
