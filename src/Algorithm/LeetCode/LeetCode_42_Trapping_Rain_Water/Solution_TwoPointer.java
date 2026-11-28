@@ -4,19 +4,20 @@ package Algorithm.LeetCode.LeetCode_42_Trapping_Rain_Water;
 //https://www.youtube.com/watch?v=bu1quf2rOp8
 class Solution_TwoPointer {
     public int trap(int[] height) {
-        int left_max = 0, right_max = 0;
-        int left = 0, right = height.length - 1;
         int ans = 0;
+        int left = 0, right = height.length - 1;
+        int leftMax = 0, rightMax = 0;
 
         while (left < right) {
+            leftMax = Math.max(leftMax, height[left]);
+            rightMax = Math.max(rightMax, height[right]);
+
             if (height[left] < height[right]) {
-                left_max = Math.max(left_max, height[left]);
-                ans += left_max - height[left];
-                left++;
+                ans += leftMax - height[left];
+                ++left;
             } else {
-                right_max = Math.max(right_max, height[right]);
-                ans += right_max - height[right];
-                right--;
+                ans += rightMax - height[right];
+                --right;
             }
         }
 
