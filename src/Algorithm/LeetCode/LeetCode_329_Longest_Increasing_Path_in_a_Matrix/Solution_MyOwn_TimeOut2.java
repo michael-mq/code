@@ -1,6 +1,6 @@
 package Algorithm.LeetCode.LeetCode_329_Longest_Increasing_Path_in_a_Matrix;
 
-class Solution_MyOwn_TimeOut {
+class Solution_MyOwn_TimeOut2 {
     int ans = 0;
 
     public int longestIncreasingPath(int[][] matrix) {
