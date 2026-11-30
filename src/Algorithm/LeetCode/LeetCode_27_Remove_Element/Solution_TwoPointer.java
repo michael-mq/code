@@ -1,6 +1,6 @@
 package Algorithm.LeetCode.LeetCode_27_Remove_Element;
 
-class Solution_Two_Pointer2 {
+class Solution_TwoPointer {
     public int removeElement(int[] nums, int val) {
         int left = 0;
         int right = nums.length;

@@ -1,6 +1,6 @@
 package Algorithm.LeetCode.LeetCode_27_Remove_Element;
 
-class Solution_Two_Pointer {
+class Solution_FastSlowPointer {
     public int removeElement(int[] nums, int val) {
         int slow = 0;
 
