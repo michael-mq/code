@@ -15,8 +15,9 @@ public class Solution_Reverse {
             }
         }
 
-        while (i >= 0) {
-            nums1[i--] = m == -1 ? nums2[n--] : nums1[m--];
+        // 只有 nums2 还没搬完时才需要继续拷贝；若 n < 0 则直接结束
+        while (n >= 0) {
+            nums1[i--] = nums2[n--];
         }
     }
 }
