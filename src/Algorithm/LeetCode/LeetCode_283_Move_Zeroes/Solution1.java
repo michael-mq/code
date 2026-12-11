@@ -3,7 +3,7 @@ package Algorithm.LeetCode.LeetCode_283_Move_Zeroes;
 import java.util.Arrays;
 
 // https://youtu.be/md032bqR22U?t=4675
-public class Solution {
+public class Solution1 {
     public void moveZeroes(int[] nums) {
         if (nums == null || nums.length <= 1) {
             return;
@@ -32,11 +32,11 @@ public class Solution {
     }
 
     public static void main(String[] args) {
-        Solution solution = new Solution();
+        Solution1 solution1 = new Solution1();
 
         int[] foo = new int[]{0, 1, 0, 3, 12};
 
-        solution.moveZeroes(foo);
+        solution1.moveZeroes(foo);
         System.out.println(Arrays.toString(foo));
     }
 }
